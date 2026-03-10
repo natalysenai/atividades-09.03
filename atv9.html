@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mostrar ou esconder texto</title>
+  </head>
+  <body>
+    <h3 id="texto">Texto . . .</h3>
+    <button onclick="botao()">mostrar/esconder texto</button>
+
+    <script>
+      function botao() {
+        let texto = document.getElementById("texto");
+
+        if (texto.style.display === "none") {
+          texto.style.display = "block";
+        }
+        else{
+            texto.style.display = "none";
+        }
+      }
+    </script>
+  </body>
+</html>s

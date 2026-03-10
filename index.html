@@ -1,0 +1,62 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <h2>Calculadora</h2>
+
+    <input type="number" id="num1" placeholder="Numero1">
+     <input type="number" id="num2" placeholder="Numero2">
+     <br>
+    <br>
+    <button onclick="soma()"> +</button>
+     <button onclick="Subtrair()">-</button>
+      <button onclick="Mult()">*</button>
+       <button onclick="Dividir()">/</button>
+       <h3>Resultado: <span id="resultado"> 0</span></h3>
+
+       <script>
+        function pegarValores(){
+          let num1 = Number(document.getElementById("num1").value);
+          let num2 = Number(document.getElementById("num2").value);
+        
+          return {num1, num2};
+        }
+          function soma(){
+            let {num1 , num2} = pegarValores();
+            let soma = num1 + num2;
+            mostrarResultado(soma);
+            
+        }
+       
+
+          function Subtrair(){
+            let {num1 , num2} = pegarValores();
+            let Subtrair = num1 - num2;
+            mostrarResultado(Subtrair);
+            
+        }
+         function Mult(){
+            let {num1 , num2} = pegarValores();
+            let Mult = num1 * num2;
+            mostrarResultado(Mult);
+            
+        }
+         function Dividir(){
+            let {num1 , num2} = pegarValores();
+            let Dividir = num1 / num2;
+            mostrarResultado(Dividir);
+            
+        }
+        function mostrarResultado(valor){
+            document.getElementById("resultado").textContent = valor;
+        }
+
+       </script>
+</body>
+</html>
+
+
